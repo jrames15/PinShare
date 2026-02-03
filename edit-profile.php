@@ -1,0 +1,1 @@
+<?php $page_title = "Edit Profile"; include "includes/header.php"; checkLogin(); ?><div class="main-content"><div class="form-container"><h1>Edit Profile</h1><p>Profile editing feature coming soon!</p><a href="profile.php?id=<?php echo $_SESSION['user_id']; ?>" class="btn-secondary">Back to Profile</a></div></div><?php include "includes/footer.php"; ?>

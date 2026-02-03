@@ -1,0 +1,9 @@
+# Enable rewrite engine
+RewriteEngine On
+
+# Prevent direct access to includes
+RewriteRule ^includes/ - [F,L]
+RewriteRule ^config/ - [F,L]
+
+# Error pages
+ErrorDocument 404 /pinterest-clone/index.php

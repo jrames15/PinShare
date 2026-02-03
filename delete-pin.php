@@ -1,0 +1,1 @@
+<?php session_start(); require_once "config/database.php"; checkLogin(); if(isset($_GET["id"])){$pin_id=(int)$_GET["id"];$user_id=$_SESSION["user_id"];mysqli_query($conn,"DELETE FROM pins WHERE id=$pin_id AND user_id=$user_id");}header("Location: profile.php?id=".$_SESSION["user_id"]);?>
