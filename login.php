@@ -10,7 +10,7 @@ if (isset($_SESSION['user_id'])) {
 
 $error = '';
 
-/*if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $username = sanitize($_POST['username']);
     $password = $_POST['password'];
     
@@ -34,7 +34,7 @@ $error = '';
             $error = 'Invalid username or password.';
         }
     }
-}*/
+}
 
 $page_title = 'Log In';
 include 'includes/header.php';
